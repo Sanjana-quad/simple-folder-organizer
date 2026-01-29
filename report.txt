@@ -1,0 +1,10 @@
+ 914.33 MB | C:\Users\Sanjana\Downloads\Anaconda3-2025.06-0-Windows-x86_64.exe
+ 781.79 MB | C:\Users\Sanjana\Downloads\ideaIC-2025.1.4.1.exe
+ 565.03 MB | C:\Users\Sanjana\Downloads\Docker Desktop Installer.exe
+ 458.71 MB | C:\Users\Sanjana\Downloads\CSP_423w_setup.exe
+ 354.41 MB | C:\Users\Sanjana\Downloads\postgresql-18.1-2-windows-x64.exe
+ 261.86 MB | C:\Users\Sanjana\Downloads\firebase-tools-instant-win.exe
+ 182.29 MB | C:\Users\Sanjana\Downloads\jdk-25_windows-x64_bin.exe
+ 119.22 MB | C:\Users\Sanjana\Downloads\Character+Design+Official+Workbook.pdf
+ 109.88 MB | C:\Users\Sanjana\Downloads\ProtonVPN_v4.2.0_x64.exe
+ 106.32 MB | C:\Users\Sanjana\Downloads\VSCodeUserSetup-x64-1.102.2.exe
